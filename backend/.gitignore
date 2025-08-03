@@ -1,0 +1,38 @@
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+.env.*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Debug
+*.swp
+
+# IDEs
+.vscode/
+.idea/
+
+# Coverage directory used by testing tools
+coverage/
+
+# MongoDB data dumps
+dump/
+
+# Build outputs
+dist/
+build/
